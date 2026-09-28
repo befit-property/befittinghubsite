@@ -24,7 +24,7 @@ export function Partners() {
           </p>
         </div>
 
-        <ul className="reveal grid grid-cols-2 gap-5">
+        {/* <ul className="reveal grid grid-cols-2 gap-5">
           {PARTNERS.map((partner) => (
             <li
               key={partner.name}
@@ -41,7 +41,29 @@ export function Partners() {
               <span className="mt-4 text-xs text-muted-foreground">{partner.note}</span>
             </li>
           ))}
-        </ul>
+        </ul> */}
+
+
+        <ul className="reveal grid grid-cols-2 gap-3 sm:gap-5">
+  {PARTNERS.map((partner) => (
+    <li
+      key={partner.name}
+      className="flex min-w-0 flex-col items-center justify-center overflow-hidden rounded-lg border border-border bg-card px-3 py-6 text-center transition-all duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-card sm:px-6 sm:py-8"
+    >
+      <div className="flex h-12 w-full items-center justify-center sm:h-16">
+        <img
+          src={partner.logo}
+          alt={partner.logoAlt}
+          width={200}
+          height={80}
+          loading="lazy"
+          className="h-full w-full object-contain"
+        />
+      </div>
+      <span className="mt-4 text-xs text-muted-foreground">{partner.note}</span>
+    </li>
+  ))}
+</ul>
       </div>
     </section>
   );

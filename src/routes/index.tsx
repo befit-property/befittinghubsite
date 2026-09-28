@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect } from "react";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
+import {IeltsVerified} from "@/components/Ieltsverified";
 import { ValueProposition } from "@/components/ValueProposition";
 import { WhyChooseUs } from "@/components/WhyChooseUs";
 import { Services } from "@/components/Services";
@@ -101,6 +102,7 @@ function Index() {
       <Header />
       <main>
         <Hero />
+        <IeltsVerified />
         <ValueProposition />
         <WhyChooseUs />
         <Services />

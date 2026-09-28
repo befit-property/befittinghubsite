@@ -225,11 +225,11 @@ export const GALLERY: GalleryItem[] = [
     alt: "Close-up of a candidate workstation with monitor and keyboard at Befitting Hub",
     category: "Workstations",
   },
-  {
-    src: galleryMeeting,
-    alt: "Private desk and seating in a quiet office room at Befitting Hub",
-    category: "Meeting / Training Areas",
-  },
+  // {
+  //   src: galleryMeeting,
+  //   alt: "Private desk and seating in a quiet office room at Befitting Hub",
+  //   category: "Meeting / Training Areas",
+  // },
   {
     src: galleryReception,
     alt: "Reception area at Befitting Hub with front desk and sofa seating",
@@ -250,12 +250,13 @@ export const GALLERY: GalleryItem[] = [
     src: galleryWaiting,
     alt: "Candidate waiting bench along a bright corridor at Befitting Hub",
     category: "Facilities",
+    span: "wide",
   },
-  {
-    src: buildImg,
-    alt: "Exterior of the Befitting Hub building in Lagos",
-    category: "Our Building",
-  },
+  // {
+  //   src: buildImg,
+  //   alt: "Exterior of the Befitting Hub building in Lagos",
+  //   category: "Our Building",
+  // },
   {
     src: yabaImg,
     alt: "Reception and lounge at Befitting Hub Yaba",
